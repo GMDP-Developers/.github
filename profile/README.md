@@ -14,9 +14,7 @@
 
 <br/>
 
-eBilling membantu ISP dan mitra reseller menjalankan usahanya dari satu tempat: dari pelanggan baru mendaftar, tagihan terbit dan dibayar, sampai koneksi pelanggan dipantau di jaringan.
-
-### ✨ Yang baru
+## ✨ Yang baru
 
 | | |
 |---|---|
@@ -32,7 +30,6 @@ eBilling membantu ISP dan mitra reseller menjalankan usahanya dari satu tempat: 
 - **Integrasi Mikrotik** — kelola pelanggan PPPoE dan paket internet dari dashboard.
 - **Notifikasi WhatsApp** — tagihan, pengingat, dan informasi layanan terkirim lewat WhatsApp API resmi Meta.
 - **Peta jaringan fiber** — lihat sebaran pelanggan dan perangkat di peta.
-- **Multi reseller** — setiap mitra punya ruang kerja, pelanggan, dan laporannya sendiri.
 - **Portal pelanggan** — pelanggan melihat tagihan dan status layanannya sendiri.
 - **Laporan** — pembayaran dan tagihan dalam satu tampilan.
 - **Tampilan baru** — lebih rapi dan lebih mudah dipakai.
