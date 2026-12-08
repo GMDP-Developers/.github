@@ -1,14 +1,13 @@
 <div align="center">
 <h1>Selamat Datang di GMDP Developers</h1>
 <h2>PT. Global Media Data Prima</h2>
-<p><b>Membangun perangkat lunak untuk penyedia layanan internet di Indonesia.</b></p>
 <p align="center"><img src="https://komarev.com/ghpvc/?username=GMDP-Developers&style=flat-square&label=Pengunjung+GMDP+Dev" alt="Visitor's Count" /></p>
 </div>
 
 <hr>
 
 <div align="center">
-  <h1>eBilling 3.0</h1>
+  <h1>eBilling 4.0</h1>
   <p><b>Satu aplikasi untuk mengelola pelanggan, tagihan, dan jaringan ISP Anda.</b></p>
   <img alt="Website" src="https://img.shields.io/website?url=https%3A%2F%2Febilling.gmdp.net.id&label=ebilling.gmdp.net.id&style=flat-square">
 </div>
